@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Saco Dormir Bebe Invierno 2 5 TOG Saco De Dormir con Piernas 18-36 Meses | Saco de dormir grueso y cálido para bebé puños plegables suave y transpirable cremallera bidireccional caja regalo'
-date: 2026-12-09 13:06:47
+date: 2026-12-10 16:02:10
 image: 'https://m.media-amazon.com/images/I/41LCENKwebL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

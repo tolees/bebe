@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Corte clásico
-- Empeine de material sintético
 - Cierre autoadherente
 - Plantilla textil
+- Corte clásico
+- Empeine de material sintético
 - Suela sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

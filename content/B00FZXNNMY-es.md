@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- pH 5,5: Respeto al pH natural de la piel, promueve barrera protectora.
 - Espuma baño bebé 1L: Limpia suavemente, sin jabón.
 - Sebamed es una marca de confianza que se esfuerza continuamente para proporcionar productos que cuidan la piel de manera efectiva. Garantía sello ECARF.
-- Testado dermatológicamente: Seguro desde 0 meses.
 - Calma con camomila: Ideal pieles sensibles.
-- pH 5,5: Respeto al pH natural de la piel, promueve barrera protectora.
+- Testado dermatológicamente: Seguro desde 0 meses.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00FZXNNMY{{</world>}}

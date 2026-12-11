@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Biodegradable y compostable
-- Algodón
 - Bastoncillos de algodón chicco para la higiene de los oídos.
-- Con punta suave y flexible.
+- Algodón
+- Biodegradable y compostable
 - Paquete de 60 piezas
+- Con punta suave y flexible.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B08CBQN7VD{{</world>}}

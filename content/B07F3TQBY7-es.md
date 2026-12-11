@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Perfecto para uso diario
 - Vans Logotipo en el pecho, logotipo en la manga y el dobladillo.
-- Lavable a máquina
 - algodón
 - Ajuste clásico con cuello redondo y mangas cortas.
+- Lavable a máquina
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07F3TQBY7{{</world>}}

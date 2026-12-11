@@ -30,8 +30,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Perfectas para snacks
 - Fácil de usar
-- Color: multicolor
 - Está hecho de plástico
+- Color: multicolor
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B000MRUOHK{{</world>}}

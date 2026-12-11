@@ -28,13 +28,13 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Cierre con correa autoadherente
-- Plantilla Adifit para medir el pie
-- Horma clásica
-- Peso: 145 g
-- Empeine ripstop y textil con refuerzos sintéticos
 - Suela TRAXION
+- Cierre con correa autoadherente
+- Empeine ripstop y textil con refuerzos sintéticos
 - Impermeable
+- Horma clásica
+- Plantilla Adifit para medir el pie
+- Peso: 145 g
 - Drop de la mediasuela: 6 mm (talón: 21 mm, antepié: 15 mm)
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Horma clásica
-- Correa autoadherente
 - Suela de EVA de una sola pieza
-- Empeine de piel sintética
 - Plantilla textil
+- Correa autoadherente
+- Empeine de piel sintética
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F29PZ8HM{{</world>}}

@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Suela y mediasuela de EVA moldeada de una sola pieza
 - Forro textil
-- Empeine textil
-- Horma clásica
-- Plantilla Cloudfoam
 - Cordones elásticos y correa autoadherente
+- Empeine textil
+- Plantilla Cloudfoam
+- Suela y mediasuela de EVA moldeada de una sola pieza
+- Horma clásica
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F2B76XX2{{</world>}}

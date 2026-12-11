@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Suela de goma
-- Empeine de material sintético
-- Cierre autoadherente
-- Horma clásica
-- La parte superior contiene al menos un 50% de material reciclado
 - Forro textil
+- Empeine de material sintético
+- Horma clásica
+- Cierre autoadherente
+- Suela de goma
+- La parte superior contiene al menos un 50% de material reciclado
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B31T8VVV{{</world>}}

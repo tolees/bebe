@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de piel sintética
-- Suela de EVA de una sola pieza
-- Horma clásica
 - Plantilla textil
+- Horma clásica
+- Suela de EVA de una sola pieza
 - Correa autoadherente
+- Empeine de piel sintética
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0F29PG9KS{{</world>}}

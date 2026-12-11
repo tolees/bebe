@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Difusión en spray que permite una aplicación cómoda
-- No aplicar cerca de los ojos
 - Leche protectora para niños
-- Contiene SPF 50
 - Resistente al agua y al sudor
+- Contiene SPF 50
+- No aplicar cerca de los ojos
+- Difusión en spray que permite una aplicación cómoda
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BXYC36QR{{</world>}}
