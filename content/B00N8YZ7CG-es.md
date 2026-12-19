@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Babymoov Swoon Motion oscilación y cuna con el asiento ergonómico cómodo y ajustable 65 x 72 cm Zinc'
-date: 2026-08-03 12:26:12
+title: 'Babymoov Swoon Motion Hamaca eléctrica para bebé Zinc'
+date: 2026-12-18 10:05:35
 image: 'https://m.media-amazon.com/images/I/41OCiPFGL7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B00N8YZ7CG-es Babymoov Swoon Motion oscilación y cuna con el asiento...'
+slug: 'B00N8YZ7CG-es Babymoov Swoon Motion Hamaca eléctrica para bebé Zinc'
 sku: 'B00N8YZ7CG-es'
-tags: [ 'babymoov','🇪🇸', ]
-actualPrice: 101.4 EUR
+tags: [ 'babymoov','bebé','🇪🇸', ]
+actualPrice: 94.99 EUR
 currency: EUR
-price: 101.4
-comparePrice: 179.9 EUR
-prodname: 'Babymoov Swoon Motion oscilación y cuna con el asiento ergonómico cómodo y ajustable 65 x 72 cm Zinc'
+price: 94.99
+comparePrice: 113.98 EUR
+prodname: 'Babymoov Swoon Motion Hamaca eléctrica para bebé Zinc'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00N8YZ7CG/?tag=tolees-21'
-descuento: '43.64'
-average: '136.319722222223'
+descuento: '16.66'
+average: '135.20270270270345'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- MELODÍAS: 8 canciones de cuna disponibles compuestas por melodías y sonidos de la naturaleza; el volumen es regulable al pie del columpio
-- MANTENIMIENTO FÁCIL: el asiento del balancín y el reductor son extraíbles y lavables a máquina a 30°.
-- BALANCÍN ELÉCTRICO: el Swoon Motion calma a tu bebé con un balanceo lateral o de adelante atrás. También puede utilizarse como tumbona fija.
-- CÓMODO: este balancín dispone de un asiento de algodón ajustable (2 posiciones) y gira a 360°. El respaldo se inclina (2 posiciones) e incluye un reductor extraíble para recién nacido.
-- INNOVADOR: el balancín cuenta con 5 velocidades de balanceo, con programación (10, 20 / 30 min) y con un detector de movimiento (el balanceo se reinicia automáticamente si tu bebé se mueve).
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B00N8YZ7CG{{</world>}}

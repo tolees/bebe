@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Horma clásica
-- Empeine textil y sintético
-- Plantilla textil
-- Suela non-marking rubber outsole
 - Cierre autoadherente de dos tiras
+- Suela non-marking rubber outsole
+- Empeine textil y sintético
+- Horma clásica
+- Plantilla textil
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0F1XZSV3N{{</world>}}

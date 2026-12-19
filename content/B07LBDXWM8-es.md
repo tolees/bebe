@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Material de calidad
 - Ofrece comodidad y libertad de movimiento
 - Detalles distintivos de la marca
-- Material de calidad
 - Pantalones para niños
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Amortiguación LIGHTMOTION
-- Empeine de malla acolchado
 - Horma clásica
 - Suela de EVA de una sola pieza
+- Amortiguación LIGHTMOTION
+- Empeine de malla acolchado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CYQ7KMBS{{</world>}}

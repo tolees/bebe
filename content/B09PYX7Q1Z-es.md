@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Gracias a su diseño sin ventilador, este notebook es muy silencioso y más eficiente
-- Un completo ordenador, muy recomendado como equipo de educación, para uso escolar, sencillo y fácil de usar
 - Nuestros equipos son fácilmente ampliables
+- Un completo ordenador, muy recomendado como equipo de educación, para uso escolar, sencillo y fácil de usar
 - Laptop con diseño rugerizado, soporta caídas de hasta 100 cm de alto y derrames de agua en el teclado y touchpad de hasta 200 ml
 - Con este ordenador portátil podrás arrancar y cargar los programas en pocos segundos
 

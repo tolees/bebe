@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Jane Puffy Bear
-- Bolso Tous
 - Bolso bowling mediano
+- Bolso Tous
 - Bolso
 - Bolso bowling mediano negro Tous 2002132351 Jane Puffy Bear
 

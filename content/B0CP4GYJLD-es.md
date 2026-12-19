@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Momentos de diversión
 - Diseño delicado
+- Momentos de diversión
 - Figura de juguete
 
 [🛒 Comprar!!!]({{< param buyurl >}})

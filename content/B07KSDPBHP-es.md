@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Gorra con visera y protección para la nuca
 - Algodón estampado con motivos de safari
 - Fácil limpieza y cuidado
+- Gorra con visera y protección para la nuca
 - Forrada con batista
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Parte de piel sintética
-- Horma clásica
 - Forro textil
 - Suela de goma que no deja marcas
+- Horma clásica
 - Cierre autoadherente
 
 [🛒 Aquí!!!]({{< param buyurl >}})

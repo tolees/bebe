@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Suela de EVA de una sola pieza
 - Cierre con tiras de velcro
-- Empeine de piel sintética
 - Forro textil
 - Horma clásica
+- Empeine de piel sintética
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DMVH6VKB{{</world>}}
