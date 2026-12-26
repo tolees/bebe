@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Empeine de malla acolchado
 - Horma clásica
 - Suela de EVA de una sola pieza
+- Empeine de malla acolchado
 - Amortiguación LIGHTMOTION
 
 [🛒 Comprar!!!]({{< param buyurl >}})

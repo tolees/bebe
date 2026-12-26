@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Algodón estampado con motivos de safari
-- Fácil limpieza y cuidado
 - Forrada con batista
 - Gorra con visera y protección para la nuca
+- Fácil limpieza y cuidado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07KSDPBHP{{</world>}}

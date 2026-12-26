@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Compra 1 talla más pequeña
+- Parte superior de piel sintética
 - Contiene al menos un 20% de material reciclado
 - Forro textil
 - Suela sintética
-- Compra 1 talla más pequeña
-- Parte superior de piel sintética
 - Suela y mediasuela de EVA
 
 [🛒 Visítala!!!]({{< param buyurl >}})

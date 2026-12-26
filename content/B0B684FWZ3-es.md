@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Sin conservantes ni colorantes, según la legislación vigente
 - Sin azúcares añadidos; contiene azúcares naturalmente presentes
-- Snacks de cereales ecológicos
 - Con vitamina B1
 - Horneados, no fritos
+- Sin conservantes ni colorantes, según la legislación vigente
+- Snacks de cereales ecológicos
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0B684FWZ3{{</world>}}

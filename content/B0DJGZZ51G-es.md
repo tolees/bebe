@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- CLIMAWARM
 - 100% poliéster (reciclado)
+- CLIMAWARM
 - Corte clásico
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

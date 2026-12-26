@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Tiene un refrescante sabor a fresa
 - Contenedor práctico y fácil de almacenar
-- Con protección contra la caries
+- Tiene un refrescante sabor a fresa
 - Ideal para uso diario
+- Con protección contra la caries
 - Gel dental para niños
 
 [🛒 Visítala!!!]({{< param buyurl >}})

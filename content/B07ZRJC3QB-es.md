@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Helly Tech Performance fabric
 - Impermeable, a prueba de viento y transpirable.
 - Reinforcement fabric on Seat and Knees
+- Helly Tech Performance fabric
 - Tejido Helly Tech Performance
 - Pantalón costero de protección completa con cintura alta.
 

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Forro textil
-- Empeine de piel y material sintético
-- Horma clásica
-- Cierre con correa autoadherente
 - Suela de goma
+- Horma clásica
+- Empeine de piel y material sintético
+- Cierre con correa autoadherente
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DHW3K64V{{</world>}}

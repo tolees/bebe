@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NUK Limpiador de lavavajillas para biberones | 500 ml | Ideal para la limpieza de biberones chupitos y accesorios | Limpiador sin fragancias | pH neutro | Botella 100% reciclable'
-date: 2026-12-04 23:15:09
+date: 2026-12-25 01:57:02
 image: 'https://m.media-amazon.com/images/I/41v6rhtYljL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

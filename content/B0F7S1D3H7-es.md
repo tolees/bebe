@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Ribete 4 x 2.
 - 2 pares de pantalones.
 - Cintura elástica.
-- Ribete 4 x 2.
 - 100 % algodón orgánico. Certificado Oeko-Tex y GOTS.
 
 [🛒 Visítala!!!]({{< param buyurl >}})
